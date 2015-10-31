@@ -1,4 +1,4 @@
-> This wiki is what to decide the `ember-easy-orm` to evolve to which direction
+> This wiki is what to decide the `ember-easy-orm` to evolve into which direction
 
 ## How to understand the store in flux?
 
